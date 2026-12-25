@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角Hj_海角Hj社区_海角Hj官方</title>
+<meta name="description" content="海角Hj社区官方站点，汇聚海角Hj博主、海角Hj话题与海角Hj论坛资讯，提供账号安全指引与内容规范说明。">
+<meta name="keywords" content="海角Hj,海角Hj社区,海角Hj官方">
+<link rel="preload" as="image" href="https://picsum.photos/seed/haijiao-hj-hero/1200/720">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-2:#0ea5a4;
+  --brand-3:#7c3aed;
+  --ink:#12203a;
+  --ink-2:#41506b;
+  --ink-3:#6b7a94;
+  --line:#dbe3ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --soft:#eaf1ff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,32,58,.08);
+  --shadow-lg:0 18px 50px rgba(18,32,58,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(15px,.95rem + .25vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem)}
+h3{font-size:clamp(1.05rem,1rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--ink);letter-spacing:.3px}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 6px 18px rgba(31,111,235,.35);
+}
+.logo span.t{color:var(--brand)}
+.menu{display:flex;gap:.25rem;align-items:center;list-style:none;margin:0;padding:0}
+.menu a{
+  display:block;padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a[aria-current="true"]{background:var(--soft);color:var(--brand)}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem .7rem;cursor:pointer;color:var(--ink);
+}
+.burger svg{width:22px;height:22px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0f3d8f 0%,#1f6feb 45%,#0ea5a4 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.28),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:clamp(2.2rem,5vw,4.6rem) 0}
+.tagline{display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:700;background:rgba(255,255,255,.16);padding:.4rem .8rem;border-radius:999px;margin-bottom:1rem}
+.tagline i{width:8px;height:8px;border-radius:50%;background:#7cf5d0;display:inline-block}
+.hero h1{font-size:clamp(1.85rem,1.2rem + 2.6vw,3rem);letter-spacing:.5px;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffe08a}
+.hero p.lead{color:rgba(255,255,255,.92);max-width:46ch;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:#fff;color:#12407f;box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.btn-primary:hover{box-shadow:0 16px 34px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);border-radius:22px;padding:1rem;
+  backdrop-filter:blur(8px);box-shadow:var(--shadow-lg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:rgba(255,255,255,.9);margin-top:.7rem;line-height:1.55}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:14px;padding:.75rem .9rem}
+.stat b{display:block;font-size:clamp(1.1rem,1rem + .8vw,1.5rem);color:#fff}
+.stat small{color:rgba(255,255,255,.82);font-size:.8rem}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+.sec-head h2{color:var(--ink);margin-top:.35rem}
+.sec-head p{color:var(--ink-2)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd3ff}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:var(--soft);color:var(--brand);font-weight:800;font-size:1.05rem;
+}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.media img{aspect-ratio:16/10;object-fit:cover}
+.tick{list-style:none;padding:0;margin:0}
+.tick li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2)}
+.tick li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:#d9f6ee;color:#0a7d63;font-size:.78rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.searchbox{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.searchbox input{
+  flex:1;padding:.66rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.95rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem .95rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/9;object-fit:cover;background:#e9eef7}
+.post-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.post h3{font-size:1.05rem;margin:0}
+.post p{color:var(--ink-2);font-size:.92rem;margin:0}
+.badge{align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand);background:var(--soft);padding:.2rem .6rem;border-radius:999px}
+.post-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.5rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .8rem;font-size:.85rem;color:var(--ink-2);
+  cursor:pointer;font-weight:600;display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffe9ef;border-color:#ff9cb5;color:#d92d5c}
+.act.saved{background:#fff5e0;border-color:#f2c14e;color:#a06a00}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:840px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:border-color .2s}
+details[open]{border-color:#bcd3ff;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;color:var(--ink);position:relative;padding-right:2rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:.85rem;color:var(--brand);font-size:1.2rem;font-weight:700}
+details[open] summary::after{content:"−"}
+details p{color:var(--ink-2);font-size:.94rem;padding-bottom:.9rem;margin:0}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#12203a 0%,#1a3a6b 55%,#0e6b66 100%);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);margin:0}
+.cta .form{display:flex;flex-direction:column;gap:.7rem}
+.cta input{
+  padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.cta input::placeholder{color:rgba(255,255,255,.7)}
+
+/* Footer */
+footer.site{background:#0f1b30;color:#c6d3e8;padding:3rem 0 1.6rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#c6d3e8;font-size:.92rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;color:#93a4bf}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#12203a;color:#fff;padding:.7rem 1.2rem;
+  border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(10,20,36,.55);display:grid;place-items:center;padding:1rem;z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);transform:translateY(12px);transition:transform .2s}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  float:right;border:none;background:var(--soft);color:var(--brand);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.1rem;font-weight:700;
+}
+.totop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;z-index:60;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 1rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .8rem;border-radius:12px}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="海角Hj 官方主页">
+      <span class="mark">Hj</span>
+      <span>海角<span class="t">Hj</span></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#brand" aria-current="true">品牌概览</a></li>
+        <li><a href="#values">社区价值</a></li>
+        <li><a href="#topics">话题专区</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="brand">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline"><i></i>海角Hj 官方站点 · 开放表达的内容社区</span>
+        <h1>海角Hj：记录真实表达，做有温度的中文社区</h1>
+        <p class="lead">海角Hj 以“真实、克制、可持续”为准则，汇聚一批关注生活观察、数码测评与城市见闻的创作者，为读者提供可读、可信、可收藏的长文内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览海角Hj话题</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本站链接</button>
+        </div>
+        <div class="stats" aria-label="社区数据概览">
+          <div class="stat"><b>12,800+</b><small>注册创作者</small></div>
+          <div class="stat"><b>46,200+</b><small>累计话题参与</small></div>
+          <div class="stat"><b>9.4 分</b><small>读者满意度</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/haijiao-hj-hero/1200/720" alt="海角Hj社区创作者在城市街角整理摄影素材" width="1200" height="720">
+        <figcaption>海角Hj 精选图文：一线创作者原图与手记同步发布，保留原始拍摄参数与地点信息。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="values">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Haijiao Hj</span>
+        <h2>海角Hj社区价值主张</h2>
+        <p>在海角Hj，内容不被算法催促，创作者可以按自己的节奏更新；读者则按照兴趣标签找到值得读完的长内容。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">真</div>
+          <h3>内容真实可核</h3>
+          <p>海角Hj对测评、探店与生活类图文执行来源标注，图片保留原始拍摄信息，减少“看图说话”的失真。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">净</div>
+          <h3>讨论氛围清爽</h3>
+          <p>评论区采用话题内引用回复，海角Hj小助手会对人身攻击类句子做提示，把讨论拉回具体问题本身。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">轻</div>
+          <h3>阅读体验轻快</h3>
+          <p>页面首屏渐进加载，长图懒加载，字体与行高在移动端同步优化，海角Hj在弱网环境下也能顺畅翻页。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">长</div>
+          <h3>内容沉淀长期</h3>
+          <p>海角Hj频道按主题归档，优质长文进入精选池，半年后仍可被搜索到，让写作真正留下痕迹。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div class="media">
+        <img src="https://picsum.photos/seed/haijiao-hj-editor/1200/750" alt="海角Hj编辑团队在工作室讨论选题排期与栏目规划" width="1200" height="750" loading="lazy">
+      </div>
+      <div>
+        <h2>海角Hj的编辑逻辑：慢一点，但更完整</h2>
+        <p>海角Hj把内容生产拆成“观察—验证—成文—校对”四步。每一个选题在进入频道之前，都要经过一次事实层面的复核：数据是否可追溯、图片是否授权、结论是否超出证据。</p>
+        <ul class="tick">
+          <li>海角Hj频道标签按生活、数码、城市、阅读四条主线划分，读者可按兴趣订阅</li>
+          <li>每篇长文附作者写作动机与素材清单，方便读者判断可信度</li>
+          <li>文末统一提供纠错入口，发现偏差可在 24 小时内获得反馈</li>
+          <li>写作规范公开可查，新注册创作者可先读三篇示范文本再动笔</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Topics</span>
+        <h2>海角Hj热门话题专区</h2>
+        <p>从城市漫游到设备实测，从夜读到日常记录，用标签筛选你关心的方向，快速找到想读的那一篇。</p>
+      </div>
+      <div class="toolbar">
+        <div class="searchbox">
+          <label for="q" class="skip">搜索海角Hj话题</label>
+          <input id="q" type="search" placeholder="搜索话题关键词，如 城市 / 数码 / 夜读" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="话题标签筛选">
+          <button class="chip on" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="city" type="button">城市见闻</button>
+          <button class="chip" data-tag="digital" type="button">数码实测</button>
+          <button class="chip" data-tag="read" type="button">夜读手记</button>
+          <button class="chip" data-tag="life" type="button">生活观察</button>
+        </div>
+      </div>
+
+      <div class="feed" id="feed">
+        <article class="post" data-tag="city" data-title="老城区清晨六点的声音地图">
+          <img src="https://picsum.photos/seed/hj-p1/900/520" alt="海角Hj作者拍摄的老城区清晨街道与早点摊" width="900" height="520" loading="lazy">
+          <div class="post-body">
+            <span class="badge">城市见闻</span>
+            <h3>老城区清晨六点的声音地图</h3>
+            <p>用三个月记录一条街的早晨：卷帘门、豆浆机、扫帚与公交车进站，海角Hj作者把声音写进时间轴。</p>
+            <div class="post-actions">
+              <button class="act" data-like type="button">👍 <span class="num">86</span></button>
+              <button class="act" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="digital" data-title="三款入门相机半年的实际使用记录">
+          <img src="https://picsum.photos/seed/hj-p2/900/520" alt="海角Hj数码实测中的三台入门相机摆放在木桌" width="900" height="520" loading="lazy">
+          <div class="post-body">
+            <span class="badge">数码实测</span>
+            <h3>三款入门相机半年的实际使用记录</h3>
+            <p>不谈参数堆砌，只讲续航、对焦与握持。海角Hj作者把三台机器带着走完六个城市，留下真实对比。</p>
+            <div class="post-actions">
+              <button class="act" data-like type="button">👍 <span class="num">124</span></button>
+              <button class="act" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="read" data-title="一份可持续的夜间阅读计划">
+          <img src="https://picsum.photos/seed/hj-p3/900/520" alt="海角Hj夜读手记场景，台灯下摊开的书页与笔记本" width="900" height="520" loading="lazy">
+          <div class="post-body">
+            <span class="badge">夜读手记</span>
+            <h3>一份可持续的夜间阅读计划</h3>
+            <p>不追求一年百本，只求每晚二十分钟的稳定输入。海角Hj整理了三套可执行的读法，并给出复盘模板。</p>
+            <div class="post-actions">
+              <button class="act" data-like type="button">👍 <span class="num">73</span></button>
+              <button class="act" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="life" data-title="一个人生活如何把厨房用顺手">
+          <img src="https://picsum.photos/seed/hj-p4/900/520" alt="海角Hj生活观察主题下的单身厨房收纳角落" width="900" height="520" loading="lazy">
+          <div class="post-body">
+            <span class="badge">生活观察</span>
+            <h3>一个人生活如何把厨房用顺手</h3>
+            <p>从动线到收纳，从锅具到清洁，海角Hj作者用两年时间把四平方米厨房改造成顺手的日常。</p>
+            <div class="post-actions">
+              <button class="act" data-like type="button">👍 <span class="num">58</span></button>
+              <button class="act" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="city" data-title="沿海小城的通勤路线观察">
+          <img src="https://picsum.photos/seed/hj-p5/900/520" alt="海角Hj城市见闻图，沿海小城的清晨公交站台" width="900" height="520" loading="lazy">
+          <div class="post-body">
+            <span class="badge">城市见闻</span>
+            <h3>沿海小城的通勤路线观察</h3>
+            <p>一条 12 公里的通勤线，如何装下一座小城的作息。海角Hj作者记录了站台人流与潮汐时间的关系。</p>
+            <div class="post-actions">
+              <button class="act" data-like type="button">👍 <span class="num">91</span></button>
+              <button class="act" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="digital" data-title="通勤降噪耳机的长期佩戴感受">
+          <img src="https://picsum.photos/seed/hj-p6/900/520" alt="海角Hj数码实测主题，通勤路上的降噪耳机特写" width="900" height="520" loading="lazy">
+          <div class="post-body">
+            <span class="badge">数码实测</span>
+            <h3>通勤降噪耳机的长期佩戴感受</h3>
+            <p>连续佩戴六十天，记录耳压、续航与通话表现。海角Hj提醒：体验因人而异，请以线下试戴为准。</p>
+            <div class="post-actions">
+              <button class="act" data-like type="button">👍 <span class="num">67</span></button>
+              <button class="act" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>海角Hj新手使用指引</h2>
+        <p>第一次来到海角Hj，可以按下面四步完成账号设置、频道订阅与首篇文章发布。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>第一步 · 完善资料</h3>
+          <p>设置昵称与头像，选择常驻城市，海角Hj会据此推荐本地话题，避免首页内容跑偏。</p>
+        </article>
+        <article class="card">
+          <h3>第二步 · 订阅频道</h3>
+          <p>在频道页勾选感兴趣的方向，订阅结果会同步到首页信息流，随时可以取消或调整顺序。</p>
+        </article>
+        <article class="card">
+          <h3>第三步 · 阅读规范</h3>
+          <p>海角Hj提供三篇示范文本，覆盖图文结构、引用标注与图片说明写法，读完再动笔更省力。</p>
+        </article>
+        <article class="card">
+          <h3>第四步 · 发布与互动</h3>
+          <p>草稿自动保存，发布后可进入审编队列；读者通过点赞、收藏与引用回复与你形成长期交流。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>海角Hj常见问答</h2>
+        <p>关于账号、内容规范与阅读体验的高频问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>海角Hj是免费使用的吗？</summary>
+          <p>读者端浏览、收藏与评论全部免费。海角Hj仅对进阶模块与创作者数据看板提供可选订阅，普通使用不受影响。</p>
+        </details>
+        <details>
+          <summary>发布内容需要满足哪些基本要求？</summary>
+          <p>内容需本人原创或已获授权，图片避免出现他人隐私信息；涉及产品价格与数据时请标注拍摄或查询时间。海角Hj的审编团队会在发布前完成事实层面复核。</p>
+        </details>
+        <details>
+          <summary>如何在海角Hj上找到本地话题？</summary>
+          <p>在个人资料里填写常驻城市后，首页会新增“本地话题”板块；也可以直接在搜索框输入城市名称，系统会过滤出对应图文与讨论。</p>
+        </details>
+        <details>
+          <summary>收藏的内容会长期保存在哪里？</summary>
+          <p>收藏夹位于个人中心的“我的收藏”页面，支持按频道和标签二次筛选。海角Hj会保留收藏记录，并允许导出为列表文本。</p>
+        </details>
+        <details>
+          <summary>遇到不合适的内容该如何反馈？</summary>
+          <p>每篇内容底部均设有纠错与反馈入口，提交后可查看处理进度。海角Hj对有效反馈会在 24 小时内给出结论与处理方式。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入海角Hj，开始你的第一篇长文</h2>
+          <p>留下常用邮箱，我们会发送创作者手册与选题建议清单，帮助你把想法整理成可读、可收藏的内容。</p>
+        </div>
+        <form class="form" id="joinForm">
+          <label class="skip" for="email">常用邮箱</label>
+          <input id="email" type="email" placeholder="请输入常用邮箱" required>
+          <button class="btn btn-primary" type="submit">获取创作者手册</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>海角Hj</h3>
+        <p style="font-size:.92rem;color:#a9bad3;margin:0">海角Hj是一个以长文与真实记录为核心的中文内容社区，倡导克制表达与持续写作。</p>
+      </div>
+      <div>
+        <h3>频道入口</h3>
+        <ul>
+          <li><a href="#topics">城市见闻</a></li>
+          <li><a href="#topics">数码实测</a></li>
+          <li><a href="#topics">夜读手记</a></li>
+          <li><a href="#topics">生活观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站点服务</h3>
+        <ul>
+          <li><a href="#guide">新手使用指引</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">创作者手册</a></li>
+          <li><a href="#values">内容规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#faq">纠错与举报</a></li>
+          <li><a href="#join">商务合作</a></li>
+          <li><a href="#brand">关于海角Hj</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海角Hj 官方站点 · 保留所有权利</span>
+      <span>海角Hj社区内容需遵守相关法律法规与平台规范</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">反馈已收到</h3>
+    <p id="modalText">感谢你为海角Hj提供反馈，我们会在 24 小时内完成核查并给出处理结论。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角Hj",
+  "alternateName":"海角Hj社区",
+  "url":"https://www.haijiaohj.example/",
+  "description":"海角Hj社区官方站点，汇聚海角Hj博主、海角Hj话题与海角Hj论坛资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haijiaohj.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      [].forEach.call(menu.querySelectorAll('a'), function(a){ a.removeAttribute('aria-current'); });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，欢迎分享给朋友'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var feed = document.getElementById('feed');
+  var qInput = document.getElementById('q');
+  var activeTag = 'all';
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有找到匹配的海角Hj话题，换个关键词试试。';
+
+  function applyFilter(){
+    var kw = (qInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    posts.forEach(function(p){
+      var tagOk = (activeTag === 'all') || p.dataset.tag === activeTag;
+      var kwOk = !kw || (p.dataset.title.toLowerCase().indexOf(kw) !== -1) || p.textContent.toLowerCase().indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      p.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      if(!emptyEl.parentNode) feed.appendChild(emptyEl);
+    } else if(emptyEl.parentNode){
+      emptyEl.parentNode.removeChild(emptyEl);
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('on'); });
+      c.classList.add('on');
+      activeTag = c.dataset.tag;
+      applyFilter();
+    });
+  });
+  qInput.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.post').forEach(function(p){
+    var likeBtn = p.querySelector('[data-like]');
+    var numEl = likeBtn.querySelector('.num');
+    var base = parseInt(numEl.textContent, 10);
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.classList.toggle('liked');
+      numEl.textContent = on ? base + 1 : base;
+      toast(on ? '已为这篇海角Hj文章点赞' : '已取消点赞');
+    });
+    var saveBtn = p.querySelector('[data-save]');
+    saveBtn.addEventListener('click', function(){
+      var on = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入你的海角Hj收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  // 表单提交 -> 弹窗
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请填写格式正确的邮箱地址');
+      return;
+    }
+    modalTitle.textContent = '提交成功';
+    modalText.textContent = '创作者手册已发送至 ' + email + '，请在收件箱中查收，并留意海角Hj的后续选题建议。';
+    modal.classList.add('show');
+    e.target.reset();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
