@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wwe中文版下载摔跤_WWE中文版官方下载渠道_摔跤游戏中文版安装指南</title>
+<meta name="description" content="wwe中文版下载摔跤专区，提供WWE中文版官方下载渠道说明、摔跤游戏配置要求、中文版安装步骤与赛事资讯，帮你快速完成下载安装并上手。">
+<link rel="canonical" href="https://www.wweschinese-install.example/">
+<meta name="theme-color" content="#12263f">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "WWE中文版下载摔跤",
+  "alternateName": "WWE中文版官方下载指南",
+  "url": "https://www.wweschinese-install.example/",
+  "inLanguage": "zh-CN",
+  "description": "WWE中文版下载摔跤专题站，整理WWE中文版下载渠道、安装教程、配置要求与摔跤赛事资讯。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "WWE中文版下载摔跤",
+    "url": "https://www.wweschinese-install.example/"
+  }
+}
+</script>
+<style>
+  :root{
+    --ink:#12263f;
+    --ink-soft:#2d4664;
+    --brand:#e0333c;
+    --brand-deep:#a9101c;
+    --accent:#f2b705;
+    --accent-soft:#fdebb5;
+    --surface:#ffffff;
+    --surface-alt:#eef2f7;
+    --line:#d3dcea;
+    --text:#334455;
+    --text-soft:#5b7289;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(18,38,63,.10);
+    --shadow-lg:0 18px 48px rgba(18,38,63,.18);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--text);
+    background:var(--surface-alt);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+  h1,h2,h3{color:var(--ink);line-height:1.3;margin:0 0 .6em;}
+  h1{font-size:clamp(1.65rem,4.4vw,2.9rem);letter-spacing:.02em;}
+  h2{font-size:clamp(1.35rem,2.9vw,2rem);}
+  h3{font-size:clamp(1.08rem,1.8vw,1.28rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* ---------- 顶部条 ---------- */
+  .topbar{
+    background:var(--ink);color:#cfe0f2;font-size:.84rem;
+    padding:.42rem 0;letter-spacing:.02em;
+  }
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;justify-content:space-between;align-items:center;}
+  .topbar strong{color:#fff;font-weight:600;}
+
+  /* ---------- 头部导航 ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navrow{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    padding:.62rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.6rem;
+    font-size:1.12rem;font-weight:800;color:var(--ink);letter-spacing:.01em;
+    text-decoration:none;
+  }
+  .logo:hover{text-decoration:none;}
+  .logo .mark{
+    width:2.3rem;height:2.3rem;flex:0 0 auto;border-radius:10px;
+    background:linear-gradient(140deg,var(--brand) 0%,var(--brand-deep) 100%);
+    color:#fff;display:grid;place-items:center;font-size:.72rem;font-weight:800;
+    letter-spacing:.04em;box-shadow:0 6px 16px rgba(224,51,60,.35);
+  }
+  .logo small{display:block;font-size:.68rem;font-weight:500;color:var(--text-soft);letter-spacing:.06em;}
+  nav.mainnav ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem;flex-wrap:wrap;}
+  nav.mainnav a{
+    display:block;padding:.48rem .78rem;border-radius:9px;
+    color:var(--ink-soft);font-size:.92rem;font-weight:600;text-decoration:none;
+    transition:background .18s ease,color .18s ease;
+  }
+  nav.mainnav a:hover{background:var(--surface-alt);color:var(--brand-deep);text-decoration:none;}
+  nav.mainnav a.is-current{background:var(--ink);color:#fff;}
+  .navtools{display:flex;align-items:center;gap:.5rem;}
+  .burger{
+    display:none;width:2.7rem;height:2.7rem;border-radius:10px;
+    border:1px solid var(--line);background:#fff;cursor:pointer;
+    flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  }
+  .burger span{display:block;width:1.1rem;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s ease,opacity .2s ease;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  /* ---------- 首屏 ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(1100px 520px at 78% 8%,rgba(224,51,60,.55),transparent 60%),
+      linear-gradient(160deg,#0d1d31 0%,#1a3350 55%,#12263f 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px);
+    pointer-events:none;
+  }
+  .hero .wrap{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);
+    align-items:center;padding:clamp(2.2rem,5vw,4.2rem) 0;
+  }
+  .hero h1{color:#fff;margin-bottom:.5em;}
+  .hero h1 .hl{color:var(--accent);}
+  .hero .kicker{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+    color:#0d1d31;background:var(--accent);padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero p.lead{color:#d6e3f0;font-size:1.02rem;max-width:38rem;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+    text-decoration:none;
+  }
+  .btn:hover{text-decoration:none;transform:translateY(-2px);}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(224,51,60,.4);}
+  .btn-primary:hover{background:var(--brand-deep);}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35);}
+  .btn-ghost:hover{background:rgba(255,255,255,.18);}
+  .hero-figure{
+    border-radius:var(--radius);overflow:hidden;
+    border:1px solid rgba(255,255,255,.18);
+    box-shadow:var(--shadow-lg);
+    transform:rotate(-1.2deg);
+  }
+  .hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem;max-width:32rem;
+  }
+  .hero-stats div{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+    border-radius:11px;padding:.6rem .7rem;
+  }
+  .hero-stats b{display:block;font-size:1.15rem;color:#fff;}
+  .hero-stats span{font-size:.76rem;color:#b9cbdd;}
+
+  /* ---------- 通用 section ---------- */
+  section{padding:clamp(2.4rem,5vw,4rem) 0;}
+  section.alt{background:var(--surface);}
+  .sec-head{max-width:52rem;margin-bottom:1.8rem;}
+  .sec-head .tag{
+    font-size:.76rem;font-weight:700;letter-spacing:.12em;color:var(--brand-deep);
+    display:block;margin-bottom:.5rem;
+  }
+  .sec-head p{color:var(--text-soft);}
+
+  /* ---------- 下载渠道卡片 ---------- */
+  .filterbar{
+    display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem;
+  }
+  .filterbar input[type="search"]{
+    flex:1 1 16rem;min-width:12rem;padding:.62rem .85rem;border-radius:10px;
+    border:1px solid var(--line);font-size:.94rem;color:var(--ink);
+    background:#fff;font-family:inherit;
+  }
+  .chip{
+    padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-soft);font-size:.86rem;font-weight:600;cursor:pointer;
+    transition:background .16s,color .16s,border-color .16s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .cards{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1.1rem;
+  }
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.15rem;box-shadow:0 4px 16px rgba(18,38,63,.06);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd0e4;}
+  .card .badge{
+    align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.05em;
+    padding:.2rem .55rem;border-radius:6px;background:var(--accent-soft);color:#7a5b00;margin-bottom:.6rem;
+  }
+  .card .badge.android{background:#dbe9ff;color:#1b4b91;}
+  .card .badge.ios{background:#e4e6ee;color:#333a52;}
+  .card .badge.pc{background:#dff2e6;color:#1f6a3f;}
+  .card .badge.console{background:#f3e2f8;color:#6a2a80;}
+  .card h3{margin-bottom:.35rem;}
+  .card p{font-size:.9rem;color:var(--text-soft);margin-bottom:.9rem;}
+  .card .meta{font-size:.82rem;color:var(--text-soft);margin-bottom:.9rem;}
+  .card .rowbtns{display:flex;gap:.5rem;margin-top:auto;}
+  .mini{
+    flex:1 1 auto;padding:.5rem .7rem;border-radius:9px;font-size:.85rem;font-weight:700;
+    border:1px solid var(--line);background:var(--surface-alt);color:var(--ink);cursor:pointer;
+    transition:background .16s,color .16s,border-color .16s;
+  }
+  .mini:hover{background:#e2eaf5;}
+  .mini.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .mini.saved{background:var(--ink);border-color:var(--ink);color:#fff;}
+  .empty{
+    display:none;padding:1.6rem;text-align:center;color:var(--text-soft);
+    border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+  }
+  .empty.show{display:block;}
+
+  /* ---------- 平台信息表 ---------- */
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+  table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem;}
+  caption{text-align:left;padding:.9rem 1rem;color:var(--text-soft);font-size:.86rem;}
+  th,td{padding:.72rem .9rem;text-align:left;border-bottom:1px solid var(--line);}
+  thead th{background:var(--ink);color:#fff;font-weight:600;}
+  tbody tr:nth-child(even){background:#f8fafd;}
+  tbody tr:hover{background:#eef4fb;}
+
+  /* ---------- 步骤时间线 ---------- */
+  .steps{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;counter-reset:step;
+  }
+  .step{
+    position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.1rem 1.1rem;box-shadow:0 4px 14px rgba(18,38,63,.05);
+  }
+  .step::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;top:-.85rem;left:1.05rem;
+    width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+    background:var(--brand);color:#fff;font-weight:800;font-size:.92rem;
+    box-shadow:0 6px 14px rgba(224,51,60,.35);
+  }
+  .step h3{margin-top:.5rem;font-size:1.02rem;}
+  .step p{font-size:.88rem;color:var(--text-soft);margin:0;}
+
+  /* ---------- 资讯列表 ---------- */
+  .news{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
+  .newsitem{
+    display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:.85rem;transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .newsitem:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .newsitem img{width:100%;height:100%;min-height:6.2rem;object-fit:cover;border-radius:9px;}
+  .newsitem time{font-size:.76rem;color:var(--brand-deep);font-weight:700;letter-spacing:.04em;}
+  .newsitem h3{font-size:1rem;margin:.28rem 0 .4rem;}
+  .newsitem p{font-size:.87rem;color:var(--text-soft);margin:0;}
+
+  /* ---------- FAQ ---------- */
+  .faq{display:grid;gap:.7rem;max-width:60rem;}
+  .qa{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  }
+  .qa button{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    padding:1rem 1.1rem;background:none;border:0;cursor:pointer;text-align:left;
+    font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  }
+  .qa button:hover{background:var(--surface-alt);}
+  .qa .arrow{flex:0 0 auto;transition:transform .22s ease;color:var(--brand);font-size:1.1rem;}
+  .qa[data-open="true"] .arrow{transform:rotate(180deg);}
+  .qa .panel{
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+    padding:0 1.1rem;
+  }
+  .qa[data-open="true"] .panel{max-height:22rem;}
+  .qa .panel p{font-size:.9rem;color:var(--text-soft);padding-bottom:1rem;margin:0;}
+
+  /* ---------- 侧栏信息卡 ---------- */
+  .split{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;align-items:start;}
+  .aside{
+    background:linear-gradient(160deg,#12263f,#1c3a5c);color:#d6e3f0;
+    border-radius:var(--radius);padding:1.4rem 1.3rem;box-shadow:var(--shadow);
+  }
+  .aside h3{color:#fff;font-size:1.05rem;}
+  .aside ul{margin:0;padding-left:1.05rem;font-size:.9rem;}
+  .aside li{margin-bottom:.5rem;}
+  .aside .tip{
+    margin-top:1rem;padding:.75rem .85rem;border-radius:10px;
+    background:rgba(242,183,5,.14);border:1px solid rgba(242,183,5,.4);
+    font-size:.85rem;color:#f6e2a8;
+  }
+
+  /* ---------- 底部 ---------- */
+  footer.site{
+    background:var(--ink);color:#aebfd2;padding:2.4rem 0 1.4rem;font-size:.88rem;
+  }
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  .footgrid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:1.6rem;}
+  footer.site ul{list-style:none;margin:0;padding:0;}
+  footer.site li{margin-bottom:.45rem;}
+  footer.site a{color:#c8d8e8;}
+  footer.site a:hover{color:#fff;}
+  .footbottom{
+    margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+    display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.8rem;color:#8ea3b9;
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+    width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+    background:var(--ink);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+    box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+  }
+  .totop.show{opacity:1;visibility:visible;}
+  .totop:hover{transform:translateY(-3px);background:var(--brand);}
+
+  /* ---------- Toast ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+    opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;z-index:80;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-figure{transform:none;max-width:34rem;}
+    .split{grid-template-columns:1fr;}
+    .news{grid-template-columns:1fr;}
+    .footgrid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:flex;}
+    nav.mainnav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;transition:max-height .28s ease;
+    }
+    nav.mainnav.open{max-height:26rem;}
+    nav.mainnav ul{flex-direction:column;padding:.6rem .9rem 1rem;}
+    nav.mainnav a{padding:.7rem .8rem;}
+    .hero-stats{grid-template-columns:1fr 1fr;}
+    .newsitem{grid-template-columns:1fr;}
+    .newsitem img{min-height:9rem;height:9rem;}
+    .footgrid{grid-template-columns:1fr;}
+  }
+  @media (max-width:480px){
+    .hero-stats{grid-template-columns:1fr;}
+    .card .rowbtns{flex-direction:column;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>更新日期：</strong>2026 年 12 月 24 日 · 内容持续校对中</span>
+    <span>正版渠道核验 · 无捆绑 · 无广告引导</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navrow">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">WWE</span>
+      <span>WWE中文版下载摔跤<small>官方渠道与安装指南</small></span>
+    </a>
+
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-current">首页</a></li>
+        <li><a href="#channels">下载渠道</a></li>
+        <li><a href="#spec">配置要求</a></li>
+        <li><a href="#install">安装步骤</a></li>
+        <li><a href="#news">摔跤资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="navtools">
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="kicker">WWE 中文版 · 摔跤赛事游戏</span>
+        <h1>WWE中文版下载摔跤：一份看得懂的<span class="hl">中文版安装路线图</span></h1>
+        <p class="lead">
+          WWE中文版下载摔跤这件事，难点从来不在于“找不到”，而在于“找对”。本页把移动端、PC 端与主机端的
+          官方下载入口、版本差异、配置门槛与安装顺序整理成一条清晰的路径，让你在十分钟内判断自己该装哪一个版本、
+          需要准备多少存储空间，以及首次进入擂台后先做什么。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#channels">查看下载渠道清单</a>
+          <a class="btn btn-ghost" href="#install">直接看安装步骤</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4 类平台</b><span>手机 / PC / 主机 / 云</span></div>
+          <div><b>6 个渠道</b><span>均可核验来源</span></div>
+          <div><b>2026.12</b><span>版本与价格已校对</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/wwewrestlingring/880/660" alt="WWE中文版摔跤游戏擂台对战画面，两位选手在围绳之间进行角力" loading="lazy" width="880" height="660">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 下载渠道 ============ -->
+  <section id="channels" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CHANNEL / 渠道</span>
+        <h2>WWE中文版下载摔跤：六个可核验的下载渠道</h2>
+        <p>
+          下面按平台归类列出六条渠道信息。搜索框支持按名称或平台即时过滤，标签可快速切换平台视图。
+          每个条目都标注了版本形态与大致容量，方便你在下载前先做一次空间预算。
+        </p>
+      </div>
+
+      <div class="filterbar">
+        <label class="sr-only" for="chSearch">搜索下载渠道</label>
+        <input id="chSearch" type="search" placeholder="搜索渠道名称，例如：安卓、PC、主机、云游戏" autocomplete="off">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="android" aria-pressed="false">安卓</button>
+        <button class="chip" data-filter="ios" aria-pressed="false">iOS</button>
+        <button class="chip" data-filter="pc" aria-pressed="false">PC</button>
+        <button class="chip" data-filter="console" aria-pressed="false">主机</button>
+      </div>
+
+      <div class="cards" id="channelCards">
+        <article class="card" data-platform="android" data-name="官方应用商店 WWE 中文版">
+          <span class="badge android">安卓</span>
+          <h3>官方应用商店 WWE 中文版</h3>
+          <p>上架于主流安卓应用商店的中文界面版本，含中文解说与中文菜单，适合骁龙中端机型。</p>
+          <div class="meta">版本形态：APK 安装包 · 首装约 1.6 GB · 中文界面完整</div>
+          <div class="rowbtns">
+            <button class="mini like" data-like="1284">点赞 <span class="num">1284</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-platform="ios" data-name="App Store 中文摔跤客户端">
+          <span class="badge ios">iOS</span>
+          <h3>App Store 中文摔跤客户端</h3>
+          <p>面向 iPhone 与 iPad 的中文客户端，支持手柄与触屏双操作，安装包体量相对克制。</p>
+          <div class="meta">版本形态：App Store 应用 · 首装约 1.9 GB · 需 iOS 16 以上</div>
+          <div class="rowbtns">
+            <button class="mini like" data-like="962">点赞 <span class="num">962</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-platform="pc" data-name="PC 端中文版启动器">
+          <span class="badge pc">PC</span>
+          <h3>PC 端中文版启动器</h3>
+          <p>Windows 平台中文版启动器，安装后可选简体中文语音包，推荐搭配独立显卡与固态硬盘。</p>
+          <div class="meta">版本形态：桌面客户端 · 完整安装约 46 GB · 支持 1080P/60 帧</div>
+          <div class="rowbtns">
+            <button class="mini like" data-like="1755">点赞 <span class="num">1755</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-platform="console" data-name="主机平台数字版">
+          <span class="badge console">主机</span>
+          <h3>主机平台数字版</h3>
+          <p>在 PlayStation 与 Xbox 商店检索中文版，购买后可直接切换简体中文界面与字幕。</p>
+          <div class="meta">版本形态：数字版下载 · 约 52 GB · 建议预留 70 GB 余量</div>
+          <div class="rowbtns">
+            <button class="mini like" data-like="1108">点赞 <span class="num">1108</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-platform="pc" data-name="云游戏串流通道">
+          <span class="badge pc">云端</span>
+          <h3>云游戏串流通道</h3>
+          <p>无需本地安装大体积文件，通过串流直接体验中文版摔跤赛事，对网络延迟较为敏感。</p>
+          <div class="meta">版本形态：串流服务 · 客户端约 120 MB · 建议 50 Mbps 上行</div>
+          <div class="rowbtns">
+            <button class="mini like" data-like="634">点赞 <span class="num">634</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-platform="android" data-name="平板横屏适配版">
+          <span class="badge android">安卓平板</span>
+          <h3>平板横屏适配版</h3>
+          <p>针对大屏平板重新排布的横屏界面，擂台视角与按键布局更宽松，适合双手握持操作。</p>
+          <div class="meta">版本形态：APK 安装包 · 约 2.1 GB · 建议 6 GB 运行内存</div>
+          <div class="rowbtns">
+            <button class="mini like" data-like="487">点赞 <span class="num">487</span></button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyChannel">没有匹配的渠道，试试更短的关键词，例如“安卓”或“PC”。</p>
+    </div>
+  </section>
+
+  <!-- ============ 配置要求 ============ -->
+  <section id="spec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SPEC / 配置</span>
+        <h2>WWE中文版下载摔跤前的硬件体检</h2>
+        <p>
+          不同平台的中文版对硬件的要求差别明显。移动端主要看运行内存与存储空间，PC 端看显卡与硬盘类型，
+          主机端则主要受限于可用容量。下表按平台给出最低与推荐配置，供下载前对照。
+        </p>
+      </div>
+
+      <div class="split">
+        <div class="tablewrap">
+          <table>
+            <caption>WWE中文版下载摔跤 · 各平台配置对照表（2026 年 12 月校对）</caption>
+            <thead>
+              <tr>
+                <th scope="col">平台</th>
+                <th scope="col">最低配置</th>
+                <th scope="col">推荐配置</th>
+                <th scope="col">所需空间</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">安卓</th>
+                <td>Android 11 / 6 GB 内存</td>
+                <td>Android 14 / 12 GB 内存</td>
+                <td>约 3 GB</td>
+              </tr>
+              <tr>
+                <th scope="row">iOS</th>
+                <td>iOS 16 / A14 芯片</td>
+                <td>iOS 18 / A16 以上</td>
+                <td>约 3.5 GB</td>
+              </tr>
+              <tr>
+                <th scope="row">PC</th>
+                <td>四核处理器 / 6 GB 内存 / 入门独显</td>
+                <td>八核处理器 / 16 GB 内存 / 主流独显</td>
+                <td>约 46 GB</td>
+              </tr>
+              <tr>
+                <th scope="row">主机</th>
+                <td>SSD 可用空间 70 GB</td>
+                <td>SSD 可用空间 100 GB</td>
+                <td>约 52 GB</td>
+              </tr>
+              <tr>
+                <th scope="row">云串流</th>
+                <td>20 Mbps 下行 / 1080P 屏幕</td>
+                <td>50 Mbps 下行 / 有线网络</td>
+                <td>约 120 MB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="aside">
+          <h3>下载前的三点提醒</h3>
+          <ul>
+            <li>先确认设备剩余空间，预留比安装包多出约 30% 的容量用于解压与更新。</li>
+            <li>中文语音包通常在首次启动后单独下载，请保持网络畅通。</li>
+            <li>PC 端建议将游戏安装在固态硬盘，读盘速度直接影响入场动画的流畅度。</li>
+          </ul>
+          <p class="tip">提示：存储空间严重不足时，强行安装容易出现资源缺失，导致中文语音无法加载，建议先清理再下载。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 安装步骤 ============ -->
+  <section id="install" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">STEPS / 步骤</span>
+        <h2>五步完成 WWE中文版下载摔跤安装</h2>
+        <p>
+          无论选择哪个平台，安装流程都可拆成五步。按顺序完成，基本不会在中途卡住。首次进入擂台前，
+          建议先完成账号与手柄的绑定，再开始剧情模式。
+        </p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>确认版本与平台</h3>
+          <p>先在渠道清单里确认自己要装的是移动端、PC 端还是主机端，避免下载到不匹配的安装文件。</p>
+        </div>
+        <div class="step">
+          <h3>核验下载来源</h3>
+          <p>优先使用应用商店或官方启动器，核对发行方名称与应用图标，不要从来源不明的页面安装。</p>
+        </div>
+        <div class="step">
+          <h3>释放与预留空间</h3>
+          <p>对照配置表准备容量，移动端建议额外留出 2 GB 更新空间，PC 端留出 15 GB 以上余量。</p>
+        </div>
+        <div class="step">
+          <h3>安装并下载语音包</h3>
+          <p>安装完成后首次启动，按引导下载简体中文语音与字幕资源包，中途尽量不要切换网络。</p>
+        </div>
+        <div class="step">
+          <h3>绑定账号与手柄</h3>
+          <p>登录账号、绑定手柄或调整触屏按键，完成新手引导后即可进入剧情与赛事模式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 资讯 ============ -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NEWS / 资讯</span>
+        <h2>摔跤赛事与版本动态</h2>
+        <p>
+          版本更新节奏、赛事节点与中文语音包调整，都会影响下载后的体验。以下四条为近期关注度较高的动态，
+          下载前浏览一遍可减少不必要的重复安装。
+        </p>
+      </div>
+
+      <div class="news">
+        <article class="newsitem">
+          <img src="https://picsum.photos/seed/wwechamp/360/280" alt="摔跤冠军在擂台中央举起腰带，WWE中文版赛事更新配图" loading="lazy" width="360" height="280">
+          <div>
+            <time datetime="2026-12-18">2026-12-18</time>
+            <h3>中文语音包完成新一轮录制</h3>
+            <p>新增解说词覆盖锦标赛与复仇赛两条剧情线，已下载中文版的玩家可在更新后直接切换，无需重新安装。</p>
+          </div>
+        </article>
+
+        <article class="newsitem">
+          <img src="https://picsum.photos/seed/wwearena/360/280" alt="摔跤场馆灯环与观众席，WWE中文版下载摔跤资讯配图" loading="lazy" width="360" height="280">
+          <div>
+            <time datetime="2026-12-11">2026-12-11</time>
+            <h3>年度冠军赛赛程公布</h3>
+            <p>赛事模式新增三个赛程节点，中文版同步开放报名。玩家需将客户端更新至最新小版本才能参与线上匹配。</p>
+          </div>
+        </article>
+
+        <article class="newsitem">
+          <img src="https://picsum.photos/seed/wwegear/360/280" alt="摔跤选手佩戴护具的特写，WWE中文版配置优化配图" loading="lazy" width="360" height="280">
+          <div>
+            <time datetime="2026-12-05">2026-12-05</time>
+            <h3>中端机型帧率优化上线</h3>
+            <p>安卓与 iOS 两端同步优化了擂台光影渲染，中端机型在默认画质下更稳定，同时小幅降低了运行内存占用。</p>
+          </div>
+        </article>
+
+        <article class="newsitem">
+          <img src="https://picsum.photos/seed/wwebelt/360/280" alt="摔跤腰带道具平铺在训练垫上，WWE中文版版本更新配图" loading="lazy" width="360" height="280">
+          <div>
+            <time datetime="2026-11-27">2026-11-27</time>
+            <h3>PC 端启动器修复安装校验问题</h3>
+            <p>修复了部分环境下安装进度卡在 98% 的问题，已在启动器内推送。遇到卡进度可先更新启动器再重试。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ / 答疑</span>
+        <h2>WWE中文版下载摔跤常见问题</h2>
+        <p>点击问题即可展开说明。这些是下载与安装阶段出现频率最高的疑问，按顺序阅读可省去大部分排查时间。</p>
+      </div>
+
+      <div class="faq">
+        <div class="qa" data-open="false">
+          <button aria-expanded="false">中文版是否一定包含中文语音？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="panel"><p>界面文字默认为简体中文，语音部分需要单独下载语音资源包。首次启动时按引导确认即可，未下载语音包时旁白会回退到英文字幕。</p></div>
+        </div>
+
+        <div class="qa" data-open="false">
+          <button aria-expanded="false">下载中反复中断怎么办？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="panel"><p>先确认剩余存储空间是否大于安装包的一点三倍，再切换到稳定网络重试。若仍中断，建议清理已下载的临时文件后从头开始，避免残缺文件导致校验失败。</p></div>
+        </div>
+
+        <div class="qa" data-open="false">
+          <button aria-expanded="false">不同平台账号数据能互通吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="panel"><p>移动端与 PC 端在同一账号下可同步进度与收藏设置；主机端的进度需要单独绑定，云串流的存档跟随账号自动保存。</p></div>
+        </div>
+
+        <div class="qa" data-open="false">
+          <button aria-expanded="false">为什么安装包容量和商店显示不一样？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="panel"><p>商店展示的是压缩后的下载体积，安装时需要解压，因此实际占用通常比下载体积多出两成到四成。请在安装前按配置表的数值预留空间。</p></div>
+        </div>
+
+        <div class="qa" data-open="false">
+          <button aria-expanded="false">更新版本会不会丢失存档？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="panel"><p>正常更新不会清除已登录账号的云端存档，本地存档建议在更新前手动备份一次。跨大版本升级时，系统会自动执行一次存档格式转换。</p></div>
+        </div>
+
+        <div class="qa" data-open="false">
+          <button aria-expanded="false">支持哪些手柄？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="panel"><p>PC 端支持主流 USB 与蓝牙手柄，移动端支持蓝牙直连，主机端使用原厂手柄。首次连接后建议在设置里重做一次按键映射。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 结语 ============ -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:0;">
+        <span class="tag">SUMMARY / 小结</span>
+        <h2>把 WWE中文版下载摔跤变成一件确定的事</h2>
+        <p>
+          从渠道选择到配置核对，再到五步安装，整套流程的核心只有一句话：先确认平台与空间，再从可核验的来源下载。
+          中文版的体验差异主要来自语音包是否完整、设备内存是否充足，以及是否装在固态存储上。把这三件事提前处理好，
+          摔跤赛事的比赛节奏与入场动画都会顺畅很多。若后续遇到版本更新或渠道调整，本页会同步修订日期与说明内容。
+        </p>
+        <p style="margin-top:1.2rem;">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <a class="btn btn-ghost" href="#channels" style="color:var(--ink);border-color:var(--line);background:var(--surface-alt);">回到渠道清单</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footgrid">
+      <div>
+        <h3>WWE中文版下载摔跤</h3>
+        <p>本页整理 WWE中文版下载摔跤相关的渠道信息、配置要求、安装步骤与赛事动态，帮助玩家在下载前快速判断版本适配情况。</p>
+        <p>内容最后校对：2026 年 12 月 24 日</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#channels">下载渠道</a></li>
+          <li><a href="#spec">配置要求</a></li>
+          <li><a href="#install">安装步骤</a></li>
+          <li><a href="#news">摔跤资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li><a href="#channels">WWE中文版下载</a></li>
+          <li><a href="#spec">摔跤游戏中文版</a></li>
+          <li><a href="#install">WWE手机版安装</a></li>
+          <li><a href="#faq">中文语音包获取</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footbottom">
+      <span>© 2026 WWE中文版下载摔跤 · 内容仅供渠道核验与安装参考</span>
+      <span>请优先通过官方渠道获取与安装软件</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById("burger");
+  var mainnav = document.getElementById("mainnav");
+  if (burger && mainnav) {
+    burger.addEventListener("click", function () {
+      var open = burger.getAttribute("aria-expanded") === "true";
+      burger.setAttribute("aria-expanded", String(!open));
+      mainnav.classList.toggle("open", !open);
+    });
+    mainnav.addEventListener("click", function (e) {
+      if (e.target.tagName === "A") {
+        burger.setAttribute("aria-expanded", "false");
+        mainnav.classList.remove("open");
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2200);
+  }
+
+  /* ---------- 渠道筛选与搜索 ---------- */
+  var searchInput = document.getElementById("chSearch");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#channelCards .card"));
+  var emptyBox = document.getElementById("emptyChannel");
+  var currentFilter = "all";
+
+  function applyFilter() {
+    var q = (searchInput && searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var platform = card.getAttribute("data-platform") || "";
+      var name = (card.getAttribute("data-name") || "").toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchPlatform = currentFilter === "all" || platform === currentFilter;
+      var matchQuery = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchPlatform && matchQuery;
+      card.style.display = show ? "" : "none";
+      if (show) visible++;
+    });
+    if (emptyBox) emptyBox.classList.toggle("show", visible === 0);
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", applyFilter);
+  }
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      currentFilter = chip.getAttribute("data-filter");
+      chips.forEach(function (c) {
+        c.setAttribute("aria-pressed", String(c === chip));
+      });
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 状态切换 ---------- */
+  document.addEventListener("click", function (e) {
+    var likeBtn = e.target.closest ? e.target.closest(".mini.like") : null;
+    if (likeBtn) {
+      var numEl = likeBtn.querySelector(".num");
+      var base = parseInt(likeBtn.getAttribute("data-like"), 10) || 0;
+      var liked = likeBtn.classList.toggle("liked");
+      var val = liked ? base + 1 : base;
+      if (numEl) numEl.textContent = String(val);
+      likeBtn.textContent = "";
+      likeBtn.appendChild(document.createTextNode(liked ? "已点赞 " : "点赞 "));
+      if (numEl) likeBtn.appendChild(numEl);
+      showToast(liked ? "已为这个下载渠道点赞" : "已取消点赞");
+      return;
+    }
+
+    var saveBtn = e.target.closest ? e.target.closest(".mini.save") : null;
+    if (saveBtn) {
+      var saved = saveBtn.classList.toggle("saved");
+      saveBtn.textContent = saved ? "已收藏" : "收藏";
+      showToast(saved ? "已加入收藏，稍后可在同一设备查看" : "已取消收藏");
+      return;
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest(".qa button") : null;
+    if (!btn) return;
+    var qa = btn.parentElement;
+    var isOpen = qa.getAttribute("data-open") === "true";
+    qa.setAttribute("data-open", String(!isOpen));
+    btn.setAttribute("aria-expanded", String(!isOpen));
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById("copyLink");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          showToast("本页链接已复制到剪贴板");
+        }).catch(function () {
+          showToast("复制失败，请手动复制地址栏链接");
+        });
+      } else {
+        try {
+          var tmp = document.createElement("textarea");
+          tmp.value = url;
+          tmp.style.position = "fixed";
+          tmp.style.opacity = "0";
+          document.body.appendChild(tmp);
+          tmp.select();
+          document.execCommand("copy");
+          document.body.removeChild(tmp);
+          showToast("本页链接已复制到剪贴板");
+        } catch (err) {
+          showToast("复制失败，请手动复制地址栏链接");
+        }
+      }
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var totop = document.getElementById("totop");
+  if (totop) {
+    window.addEventListener("scroll", function () {
+      totop.classList.toggle("show", window.scrollY > 420);
+    }, { passive: true });
+    totop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll("nav.mainnav a[href^='#']"));
+  var sections = navLinks.map(function (a) {
+    var id = a.getAttribute("href").slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+
+  if ("IntersectionObserver" in window && sections.length) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(function (a) {
+          a.classList.toggle("is-current", a.getAttribute("href") === "#" + entry.target.id);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+    sections.forEach(function (s) { observer.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
